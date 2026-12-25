@@ -362,6 +362,32 @@ class ContentManagementTest extends TestCase
         $this->assertDatabaseHas('posts', ['title' => 'Pengumuman Baru Editor', 'type' => Post::TYPE_PENGUMUMAN]);
     }
 
+    public function test_search_is_case_insensitive_and_published_scope_uses_boolean(): void
+    {
+        Post::factory()->berita()->published()->create(['title' => 'Ekspedisi Meratus']);
+        Post::factory()->berita()->published()->create(['title' => 'Kegiatan Kampus']);
+
+        $this->get(route('portal.berita.index', ['q' => 'meratus']))
+            ->assertOk()
+            ->assertSee('Ekspedisi Meratus')
+            ->assertDontSee('Kegiatan Kampus');
+
+        $published = TourPackage::factory()->published()->create();
+        $draft = TourPackage::factory()->unpublished()->create();
+
+        $this->assertSame([$published->id], TourPackage::published()->pluck('id')->all());
+        $this->assertTrue($published->fresh()->is_published);
+        $this->assertFalse($draft->fresh()->is_published);
+    }
+
+    public function test_postgresql_query_builder_compiles_where_like_to_ilike(): void
+    {
+        $query = DB::connection('pgsql')->table('tour_packages')->whereLike('title', '%loksado%');
+
+        $this->assertStringContainsString('ilike', strtolower($query->toSql()));
+        $this->assertSame(['%loksado%'], $query->getBindings());
+    }
+
     public function test_feature_tests_use_sqlite_in_memory(): void
     {
         $this->assertSame('sqlite', DB::connection()->getDriverName());
