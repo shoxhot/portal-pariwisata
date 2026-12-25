@@ -6,6 +6,140 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-primary: #B83269;
+    --color-on-primary: #FFFFFF;
+    --color-primary-hover: #8C0749;
+    --color-primary-container: #FFD9E2;
+    --color-on-primary-container: #3E001C;
+    --color-secondary: #F6C1D3;
+    --color-on-secondary: #2E1A24;
+    --color-surface: #FFF6F8;
+    --color-on-surface: #2E1A24;
+    --color-surface-container-lowest: #FFFFFF;
+    --color-surface-container-low: #FFECF2;
+    --color-surface-container: #FCD9E7;
+    --color-on-surface-variant: #58404B;
+    --color-outline: #8B6F7C;
+    --color-outline-variant: #DFBECB;
+    --color-error: #BA1A1A;
+    --color-on-error: #FFFFFF;
+    --color-success: #006E21;
+    --color-on-success: #FFFFFF;
+
+    --font-display: 'Fraunces', sans-serif;
+    --font-headline: 'Fraunces', sans-serif;
+    --font-title: 'Fraunces', sans-serif;
+    --font-body: 'Work Sans', sans-serif;
+    --font-label: 'Work Sans', sans-serif;
+
+    --text-display-lg: 56px;
+    --text-display-lg--line-height: 62px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 600;
+
+    --text-display-lg-mobile: 32px;
+    --text-display-lg-mobile--line-height: 38px;
+    --text-display-lg-mobile--letter-spacing: -0.25px;
+    --text-display-lg-mobile--font-weight: 600;
+
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 42px;
+    --text-headline-lg--letter-spacing: -0.25px;
+    --text-headline-lg--font-weight: 600;
+
+    --text-headline-lg-mobile: 28px;
+    --text-headline-lg-mobile--line-height: 34px;
+    --text-headline-lg-mobile--letter-spacing: -0.2px;
+    --text-headline-lg-mobile--font-weight: 600;
+
+    --text-headline-md: 24px;
+    --text-headline-md--line-height: 30px;
+    --text-headline-md--font-weight: 600;
+
+    --text-title-lg: 20px;
+    --text-title-lg--line-height: 26px;
+    --text-title-lg--font-weight: 500;
+
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--font-weight: 600;
+
+    --text-body-lg: 16px;
+    --text-body-lg--line-height: 26px;
+    --text-body-lg--font-weight: 400;
+
+    --text-body-md: 14px;
+    --text-body-md--line-height: 22px;
+    --text-body-md--font-weight: 400;
+
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.25px;
+    --text-label-lg--font-weight: 600;
+
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.5px;
+    --text-label-sm--font-weight: 500;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section-md: 48px;
+    --spacing-section-lg: 72px;
+    --spacing-page-margin: 24px;
+
+    --radius-none: 0px;
+    --radius-sm: 2px;
+    --radius-md: 4px;
+    --radius-lg: 6px;
+    --radius-full: 9999px;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-surface);
+        color: var(--color-on-surface);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+    }
+}
+
+@utility duration-state-change {
+    transition-duration: 150ms;
+}
+
+@utility duration-surface-enter {
+    transition-duration: 250ms;
+}
+
+@utility ease-state-change {
+    transition-timing-function: ease-out;
+}
+
+@utility ease-surface-enter {
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
 }
