@@ -32,7 +32,7 @@
                     class="font-label text-label-lg text-on-primary border-b-2 pb-1 transition-colors duration-state-change ease-state-change {{ $item['active'] ? 'border-secondary' : 'border-transparent hover:border-secondary' }}"
                 >{{ $item['label'] }}</a>
             @endforeach
-            <a href="#" title="Portal Admin" class="font-label text-label-lg bg-surface-container-lowest text-primary hover:bg-secondary hover:text-on-secondary px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change ease-state-change">Portal Admin</a>
+            <a href="{{ route('admin.dashboard') }}" title="Portal Admin" class="font-label text-label-lg bg-surface-container-lowest text-primary hover:bg-secondary hover:text-on-secondary px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change ease-state-change">Portal Admin</a>
         </nav>
 
         <button
@@ -76,6 +76,6 @@
             @click="open = false"
             class="font-label text-label-lg py-gutter-xs border-b transition-colors duration-state-change ease-state-change {{ request()->routeIs('portal.visi-misi') ? 'border-secondary text-secondary' : 'border-primary text-on-primary hover:text-secondary' }}"
         >Visi &amp; Misi</a>
-        <a href="#" @click="open = false" class="font-label text-label-lg bg-surface-container-lowest text-primary hover:bg-secondary hover:text-on-secondary px-gutter-md py-gutter-sm rounded-sm text-center mt-gutter-xs transition-colors duration-state-change ease-state-change">Portal Admin</a>
+        <a href="{{ route('admin.dashboard') }}" @click="open = false" class="font-label text-label-lg bg-surface-container-lowest text-primary hover:bg-secondary hover:text-on-secondary px-gutter-md py-gutter-sm rounded-sm text-center mt-gutter-xs transition-colors duration-state-change ease-state-change">Portal Admin</a>
     </nav>
 </header>
