@@ -16,3 +16,5 @@ Buat feature test: editor mendapat 403 pada manajemen pengguna,
 dan tamu diarahkan ke login. Pastikan test memakai SQLite
 in-memory, bukan database MySQL saya.
 Tambahkan prompt ini ke docs/prompt-backend.md.
+
+Baca AGENTS.md dan docs/PRD.md. Jangan baca .env. Tahap 3: buat CRUD admin untuk semua modul di PRD, termasuk paket wisata beserta galeri dan manajemen user, sesuai design/DESIGN.md. Pakai Form Request, paginasi, slug unik, pencarian dengan whereLike, dan unggah gambar lewat Storage dengan disk dari konfigurasi. Ganti data contoh di halaman publik dengan data database. Lengkapi minimal 5 feature test sesuai PRD, lalu jalankan. Tambahkan prompt ini ke docs/prompt-backend.md.

@@ -20,5 +20,13 @@ class Page extends Model
         'title',
         'body',
         'image',
+        'meta',
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'meta' => 'array',
+        ];
+    }
 }

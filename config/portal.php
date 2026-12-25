@@ -24,4 +24,15 @@ return [
         'password' => env('EDITOR_PASSWORD'),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Penyimpanan unggahan
+    |--------------------------------------------------------------------------
+    |
+    | Semua berkas unggahan admin disimpan melalui Storage pada disk ini.
+    |
+    */
+
+    'upload_disk' => env('PORTAL_UPLOAD_DISK', 'public'),
+
 ];

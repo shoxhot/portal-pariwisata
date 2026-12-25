@@ -8,7 +8,7 @@ trait HasUniqueSlug
 {
     public static function bootHasUniqueSlug(): void
     {
-        static::creating(function (self $model) {
+        static::saving(function (self $model) {
             $current = trim((string) $model->getAttribute('slug'));
 
             if ($current !== '') {
@@ -23,7 +23,10 @@ trait HasUniqueSlug
             $slug = $base;
             $counter = 2;
 
-            while (static::query()->where('slug', $slug)->exists()) {
+            while (static::query()
+                ->where('slug', $slug)
+                ->when($model->exists, fn ($query) => $query->where($model->getKeyName(), '!=', $model->getKey()))
+                ->exists()) {
                 $slug = $base.'-'.$counter;
                 $counter++;
             }

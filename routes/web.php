@@ -1,7 +1,12 @@
 <?php
 
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\FacilityController;
+use App\Http\Controllers\Admin\HeroSlideController;
+use App\Http\Controllers\Admin\PageController;
 use App\Http\Controllers\Admin\PostController;
+use App\Http\Controllers\Admin\StudyProgramController;
+use App\Http\Controllers\Admin\TourPackageController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\PortalController;
@@ -39,10 +44,40 @@ Route::middleware('auth')
         Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
 
         Route::middleware('role:admin,editor')->group(function () {
-            Route::get('/posts', [PostController::class, 'index'])->name('posts.index');
+            Route::get('/posts', [PostController::class, 'all'])->name('posts.index');
+            Route::resource('berita', PostController::class)
+                ->parameters(['berita' => 'post'])
+                ->except(['show']);
+            Route::resource('pengumuman', PostController::class)
+                ->parameters(['pengumuman' => 'post'])
+                ->except(['show']);
         });
 
         Route::middleware('role:admin')->group(function () {
-            Route::get('/users', [UserController::class, 'index'])->name('users.index');
+            Route::resource('hero-slides', HeroSlideController::class)
+                ->parameters(['hero-slides' => 'heroSlide'])
+                ->except(['show']);
+
+            Route::get('/sambutan', [PageController::class, 'editSambutan'])->name('sambutan.edit');
+            Route::put('/sambutan', [PageController::class, 'updateSambutan'])->name('sambutan.update');
+            Route::get('/visi-misi', [PageController::class, 'editVisiMisi'])->name('visi-misi.edit');
+            Route::put('/visi-misi', [PageController::class, 'updateVisiMisi'])->name('visi-misi.update');
+
+            Route::resource('program-studi', StudyProgramController::class)
+                ->parameters(['program-studi' => 'studyProgram'])
+                ->except(['show']);
+
+            Route::resource('fasilitas', FacilityController::class)
+                ->parameters(['fasilitas' => 'facility'])
+                ->except(['show']);
+
+            Route::resource('paket-wisata', TourPackageController::class)
+                ->parameters(['paket-wisata' => 'tourPackage'])
+                ->except(['show']);
+
+            Route::delete('/paket-wisata/{tourPackage}/galeri/{tourGallery}', [TourPackageController::class, 'destroyGallery'])
+                ->name('paket-wisata.galeri.destroy');
+
+            Route::resource('users', UserController::class)->except(['show']);
         });
     });
