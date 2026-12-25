@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button — Politeknik Pariwisata Banua — Editorial Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-on-surface mb-2">Button</h1>
+    <p class="text-body-md text-on-surface-variant">
+      Tombol aksi utama dan sekunder dengan sudut nyaris tajam untuk navigasi editorial dan panel admin.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">primary &amp; secondary</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Gunakan varian primary (#B83269) untuk aksi utama, secondary untuk aksi pendamping, dan disabled saat aksi belum tersedia.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-on-surface-variant">Primary</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change"
+        >
+          <span data-design-text-token="label-lg">Jelajahi Paket</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-on-surface-variant">Secondary</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center bg-surface-container-lowest text-primary border border-primary hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change"
+        >
+          <span data-design-text-token="label-lg">Lihat Semua Berita</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-on-surface-variant">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center bg-surface-container text-on-surface-variant opacity-60 cursor-not-allowed px-gutter-lg py-3 rounded-sm font-label text-label-lg"
+        >
+          <span data-design-text-token="label-lg">Simpan Paket</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">icon</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Tombol ikon ringkas untuk kontrol bilah navigasi mobile, paginasi, atau aksi baris tabel.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Tutup menu"
+        class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm transition-colors duration-state-change ease-state-change"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">with-icon</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Tombol aksi dengan ikon pengarah untuk tindakan spesifik di portal publik maupun panel admin.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change"
+      >
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Tambah Paket Wisata</span>
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>

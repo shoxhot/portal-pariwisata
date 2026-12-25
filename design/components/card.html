@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — Politeknik Pariwisata Banua — Editorial Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-on-surface mb-2">Card</h1>
+    <p class="text-body-md text-on-surface-variant">
+      Kartu editorial berbingkai tipis dan bersudut nyaris tajam untuk paket wisata, artikel berita, dan ringkasan metrik admin.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">elevated</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Kartu informasi statis dengan latar putih bersih dan garis batas tipis tanpa bayangan berat.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Program Studi</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">D4 Usaha Perjalanan Wisata</h3>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Kurikulum terapan manajemen destinasi, kurasi tur edukasi, dan tata kelola biro perjalanan berkelanjutan.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">action</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Kartu editorial dengan tombol aksi eksplisit di bagian bawah, ideal untuk daftar paket wisata atau berita.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md"
+      >
+        <div class="flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">3 Hari 2 Malam</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Eksplorasi Pasar Terapung Lok Baintan</h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Menyusuri kehidupan sungai Martapura bersama pemandu mahasiswa D4 Perjalanan Wisata.</p>
+        </div>
+        <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">Rp 1.450.000</span>
+          <a href="#" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-hover transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Lihat Detail</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">interactive</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Kartu tautan penuh untuk navigasi artikel atau paket wisata di halaman indeks.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-sm overflow-hidden flex flex-col transition-colors duration-state-change"
+      >
+        <div class="bg-surface-container-low h-48 w-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">image</span>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">18 Desember 2026</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary transition-colors duration-state-change">Kuliah Lapangan Ekowisata Loksado</h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Mahasiswa semester lima merancang jalur interpretasi alam bersama masyarakat adat Dayak Meratus.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>

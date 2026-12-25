@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table — Politeknik Pariwisata Banua — Editorial Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-on-surface mb-2">Table</h1>
+    <p class="text-body-md text-on-surface-variant">
+      Tabel data terstruktur untuk daftar paket wisata, berita, dan pengelolaan konten di panel admin.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">interactive</h2>
+    <p class="text-body-md text-on-surface-variant mb-6">
+      Tabel kelola paket wisata dengan tajuk kolom tegas, angka tabular, status terbit, dan tombol aksi baris.
+    </p>
+    <!-- COMPONENT: table-interactive -->
+    <div
+      data-component-id="table-interactive"
+      data-component-type="table"
+      data-component-variant="interactive"
+      class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-x-auto"
+    >
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-surface-container-low border-b border-outline-variant">
+          <tr>
+            <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant">
+              <span data-design-text-token="label-sm">Paket Wisata</span>
+            </th>
+            <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant">
+              <span data-design-text-token="label-sm">Destinasi</span>
+            </th>
+            <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant">
+              <span data-design-text-token="label-sm">Durasi</span>
+            </th>
+            <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant text-right">
+              <span data-design-text-token="label-sm">Harga</span>
+            </th>
+            <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant">
+              <span data-design-text-token="label-sm">Status</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-outline-variant">
+          <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+            <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface">
+              <span data-design-text-token="body-md">Eksplorasi Pasar Terapung Lok Baintan</span>
+            </td>
+            <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant">
+              <span data-design-text-token="body-md">Banjar, Kalimantan Selatan</span>
+            </td>
+            <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant tabular-nums">
+              <span data-design-text-token="body-md">3 Hari</span>
+            </td>
+            <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface text-right tabular-nums">
+              <span data-design-text-token="body-md">Rp 1.450.000</span>
+            </td>
+            <td class="px-gutter-md py-gutter-md">
+              <span data-design-text-token="label-sm" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-secondary text-on-secondary font-label text-label-sm">Terbit</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <header class="bg-primary text-on-primary border-b border-primary-hover">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-primary">Politeknik Pariwisata Banua</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary">Kalimantan Selatan</span>
+          </div>
+        </a>
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-lg">
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-secondary pb-1">Beranda</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-transparent hover:border-secondary pb-1 transition-colors duration-state-change">Paket Wisata</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-transparent hover:border-secondary pb-1 transition-colors duration-state-change">Berita</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-transparent hover:border-secondary pb-1 transition-colors duration-state-change">Program Studi</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary border-b-2 border-transparent hover:border-secondary pb-1 transition-colors duration-state-change">Fasilitas</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg bg-surface-container-lowest text-primary hover:bg-secondary hover:text-on-secondary px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change">Portal Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Editorial Asimetris -->
+      <section class="max-w-7xl mx-auto px-gutter-xl pt-section-md pb-section-lg">
+        <div class="grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Edisi Kampus &amp; Wisata Edukasi</span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">Merawat Pesona Sungai dan Budaya Banua</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              Politeknik Pariwisata Banua mempertemukan pendidikan vokasi perhotelan dengan kurasi paket wisata edukasi berakar pada kearifan lokal Kalimantan Selatan.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a
+                href="#"
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                class="inline-flex items-center justify-center bg-primary text-on-primary hover:bg-primary-hover px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change"
+              >
+                <span data-design-text-token="label-lg">Jelajahi Paket Wisata</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a
+                href="#"
+                data-component-id="button-secondary"
+                data-component-type="button"
+                data-component-variant="secondary"
+                class="inline-flex items-center justify-center bg-surface-container-lowest text-primary border border-primary hover:bg-surface-container-low px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change"
+              >
+                <span data-design-text-token="label-lg">Kenali Program Studi</span>
+              </a>
+            </div>
+          </div>
+          <div class="col-span-7">
+            <figure class="relative">
+              <img src="../images/hero_banua_river.jpg" alt="Perahu jukung di Pasar Terapung Lok Baintan saat matahari terbit" class="w-full h-[520px] object-cover rounded-sm border border-outline-variant">
+              <figcaption class="mt-gutter-sm flex items-center justify-between text-on-surface-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Pasar Terapung Lok Baintan — Laboratorium Alam Mahasiswa</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">01 / 03</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sambutan Direktur (Asimetris) -->
+      <section class="bg-surface-container-low border-y border-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-4">
+            <img src="../images/director_portrait.jpg" alt="Potret Direktur Politeknik Pariwisata Banua" class="w-full h-[420px] object-cover rounded-sm border border-outline-variant">
+          </div>
+          <div class="col-span-7 col-start-6 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Sambutan Direktur</span>
+            <blockquote data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+              "Pariwisata bukan sekadar perjalanan, melainkan ruang belajar hidup untuk menjaga martabat budaya dan ekosistem sungai kita."
+            </blockquote>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              Selamat datang di portal resmi Politeknik Pariwisata Banua. Melalui pembelajaran terapan di kampus dan praktik lapangan langsung bersama komunitas desa wisata, kami menyiapkan lulusan yang tangguh, ramah, dan berwawasan lestari.
+            </p>
+            <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+              <div>
+                <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Dr. Hj. Ratna Kusumawardhani, M.Par.</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Direktur Politeknik Pariwisata Banua</p>
+              </div>
+              <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover inline-flex items-center gap-gutter-xs">
+                <span>Visi &amp; Misi Kampus</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paket Wisata Unggulan -->
+      <section class="max-w-7xl mx-auto px-gutter-xl py-section-lg">
+        <div class="flex items-end justify-between border-b border-outline-variant pb-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Kurasi Perjalanan Edukasi</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Paket Wisata Unggulan</h2>
+          </div>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover inline-flex items-center gap-gutter-xs">
+            <span>Semua Paket Wisata</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- 1 Kartu Besar (Utama) -->
+          <article class="col-span-7 bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+            <div>
+              <img src="../images/paket_loksado.jpg" alt="Rakit bambu di Sungai Amandit Loksado" class="w-full h-96 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Loksado, Hulu Sungai Selatan</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">4 Hari 3 Malam</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Ekspedisi Rakit Bambu &amp; Hutan Meratus</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Menyusuri aliran Sungai Amandit dengan rakit bambu tradisional dan berdialog tentang konservasi adat bersama masyarakat Dayak Meratus.</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface tabular-nums">Rp 2.150.000</span>
+              <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover inline-flex items-center gap-gutter-xs">
+                <span>Baca Detail Paket</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 2 Kartu Kecil -->
+          <div class="col-span-5 flex flex-col justify-between gap-gutter-lg">
+            <article class="flex-1 bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex">
+              <img src="../images/paket_bekantan.jpg" alt="Bekantan di hutan bakau Pulau Bakut" class="w-40 h-full object-cover shrink-0">
+              <div class="p-gutter-md flex flex-col justify-between gap-gutter-xs flex-1">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Barito Kuala • 2 Hari 1 Malam</span>
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Jejak Konservasi Bekantan Pulau Bakut</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pengamatan satwa endemik dan ekosistem mangrove Jembatan Barito.</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">Rp 980.000</span>
+                  <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Detail</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex-1 bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex">
+              <img src="../images/paket_sasirangan.jpg" alt="Kain Sasirangan khas Banjar" class="w-40 h-full object-cover shrink-0">
+              <div class="p-gutter-md flex flex-col justify-between gap-gutter-xs flex-1">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Banjarmasin • 1 Hari</span>
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Lokakarya Pewarnaan Kain Sasirangan</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Belajar teknik jelujur dan pewarna alam bersama perajin kampung.</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface tabular-nums">Rp 550.000</span>
+                  <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Detail</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Berita & Pengumuman (Asimetris 7 : 5) -->
+      <section class="bg-surface-container-low border-y border-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl">
+          <!-- Kolom Berita -->
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between border-b border-outline-variant pb-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Warta Kampus</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Berita Terbaru</h2>
+              </div>
+              <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Arsip Berita</a>
+            </div>
+
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden">
+              <img src="../images/news_campus_culinary.jpg" alt="Mahasiswa tata boga menyajikan kuliner Banjar" class="w-full h-64 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">20 Desember 2026</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Mahasiswa Polpar Banua Raih Juara Kuliner Nusantara 2026</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tim D3 Seni Kuliner mengangkat gastronomi Soto Banjar dan kue tradisional berbahan pangan lokal lahan basah.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kolom Pengumuman Bertanggal -->
+          <div class="col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between border-b border-outline-variant pb-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Papan Informasi</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Pengumuman</h2>
+              </div>
+              <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Semua</a>
+            </div>
+
+            <ul class="bg-surface-container-lowest border border-outline-variant rounded-sm divide-y divide-outline-variant">
+              <li class="p-gutter-lg flex items-start gap-gutter-md hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="bg-secondary text-on-secondary px-gutter-md py-gutter-sm rounded-sm text-center shrink-0 min-w-16">
+                  <span data-design-text-token="title-lg" class="block font-headline text-title-lg tabular-nums">22</span>
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase">Des 2026</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">22 Desember 2026</span>
+                  <a href="#" data-design-text-token="title-md" class="font-body text-title-md text-on-surface hover:text-primary">Jadwal Ujian Akhir Semester Ganjil 2026/2027</a>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pelaksanaan praktik laboratorium dimulai 5 Januari 2027.</span>
+                </div>
+              </li>
+              <li class="p-gutter-lg flex items-start gap-gutter-md hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="bg-secondary text-on-secondary px-gutter-md py-gutter-sm rounded-sm text-center shrink-0 min-w-16">
+                  <span data-design-text-token="title-lg" class="block font-headline text-title-lg tabular-nums">18</span>
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase">Des 2026</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">18 Desember 2026</span>
+                  <a href="#" data-design-text-token="title-md" class="font-body text-title-md text-on-surface hover:text-primary">Pendaftaran Kunjungan Wisata Edukasi Sekolah Mitra</a>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Kuota periode Februari–Maret 2027 telah dibuka melalui humas kampus.</span>
+                </div>
+              </li>
+              <li class="p-gutter-lg flex items-start gap-gutter-md hover:bg-surface-container-low transition-colors duration-state-change">
+                <div class="bg-secondary text-on-secondary px-gutter-md py-gutter-sm rounded-sm text-center shrink-0 min-w-16">
+                  <span data-design-text-token="title-lg" class="block font-headline text-title-lg tabular-nums">12</span>
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm uppercase">Des 2026</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">12 Desember 2026</span>
+                  <a href="#" data-design-text-token="title-md" class="font-body text-title-md text-on-surface hover:text-primary">Sertifikasi Kompetensi Pramuwisata Muda Gelombang II</a>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Daftar peserta uji kompetensi LSP Pariwisata telah diterbitkan.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program Studi & Fasilitas -->
+      <section class="max-w-7xl mx-auto px-gutter-xl py-section-lg">
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-6 flex flex-col gap-gutter-lg">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Akademik Vokasi</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Program Studi</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-gutter-md">
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Sarjana Terapan (D4)</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Usaha Perjalanan Wisata</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Perancangan tur, manajemen destinasi, dan pemanduan ekowisata berkelanjutan.</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">map</span>
+              </article>
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Diploma Tiga (D3)</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Perhotelan &amp; Tata Graha</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Operasional kantor depan, layanan kamar, dan keramahtamahan berstandar global.</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">hotel</span>
+              </article>
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Diploma Tiga (D3)</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Seni Kuliner &amp; Gastronomi</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pengolahan boga Nusantara, pastri modern, dan manajemen dapur komersial.</p>
+                </div>
+                <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">restaurant</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="col-span-6 flex flex-col gap-gutter-lg">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Lingkungan Belajar</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Fasilitas Kampus</h2>
+            </div>
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden">
+              <img src="../images/facility_hotel_lab.jpg" alt="Lobi Hotel Praktik Terapan Polpar Banua" class="w-full h-72 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Hotel Praktik Terapan &amp; Dapur Gastronomi</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Dilengkapi 24 kamar simulasi, lobi resepsionis, studio perjalanan digital, serta laboratorium boga berstandar industri.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-on-surface text-surface border-t border-outline-variant py-section-md">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-surface">Politeknik Pariwisata Banua</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary max-w-prose">Jl. Ahmad Yani Km. 18, Landasan Ulin, Banjarbaru, Kalimantan Selatan 70724</p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary mb-gutter-xs">Navigasi</span>
+          <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-surface hover:text-secondary">Beranda</a>
+          <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-surface hover:text-secondary">Daftar Paket Wisata</a>
+          <a href="#" data-design-text-token="body-md" class="font-body text-body-md text-surface hover:text-secondary">Berita &amp; Pengumuman</a>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary mb-gutter-xs">Kontak Resmi</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-surface">humas@polparbanua.ac.id</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-surface tabular-nums">(0511) 470-5512</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

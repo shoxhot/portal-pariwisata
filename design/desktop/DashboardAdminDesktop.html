@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Sidebar Admin -->
+    <aside class="w-64 shrink-0 min-h-screen bg-on-surface text-surface border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="px-gutter-lg h-20 flex items-center gap-gutter-sm border-b border-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">explore</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-surface">Polpar Banua</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Panel Admin</span>
+          </div>
+        </div>
+
+        <nav aria-label="Navigasi Admin" class="p-gutter-md flex flex-col gap-gutter-xs">
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm bg-primary text-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">luggage</span>
+            <span>Paket Wisata</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">article</span>
+            <span>Berita &amp; Pengumuman</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span>Prodi &amp; Fasilitas</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span>Pengguna</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-on-surface-variant flex flex-col gap-gutter-sm">
+        <div class="px-gutter-sm">
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-surface">Siti Rahmawati</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Administrator</p>
+        </div>
+        <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-sm text-secondary hover:text-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-lg">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Ringkasan Portal</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Dashboard Pengelola</h1>
+        </div>
+        <a href="#" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary hover:bg-primary-hover px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span>Tambah Paket Wisata</span>
+        </a>
+      </header>
+
+      <!-- Metrik Ringkas -->
+      <section class="grid grid-cols-12 gap-gutter-lg">
+        <article class="col-span-3 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Paket Wisata Terbit</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">9</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">3 paket berstatus draf</span>
+        </article>
+        <article class="col-span-3 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Berita Dipublikasikan</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">24</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">4 artikel bulan ini</span>
+        </article>
+        <article class="col-span-3 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Pengumuman Aktif</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">7</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Terakhir 22 Des 2026</span>
+        </article>
+        <article class="col-span-3 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Pengguna Terdaftar</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">5</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">2 Admin, 3 Editor</span>
+        </article>
+      </section>
+
+      <!-- Aktivitas Konten Terbaru -->
+      <section class="grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-8 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pembaruan Konten Terbaru</h2>
+            <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Kelola Paket</a>
+          </div>
+          <ul class="divide-y divide-outline-variant">
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Ekspedisi Rakit Bambu &amp; Hutan Meratus</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Paket Wisata • Diperbarui oleh Siti Rahmawati</p>
+              </div>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs bg-secondary text-on-secondary rounded-sm font-label text-label-sm">Terbit</span>
+            </li>
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Mahasiswa Polpar Banua Raih Juara Kuliner Nusantara 2026</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Berita • Diunggah oleh Ahmad Fauzi (Editor)</p>
+              </div>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs bg-secondary text-on-secondary rounded-sm font-label text-label-sm">Terbit</span>
+            </li>
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Lokakarya Pewarnaan Kain Sasirangan</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Paket Wisata • Menunggu unggah galeri</p>
+              </div>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs bg-surface-container-low text-on-surface-variant border border-outline-variant rounded-sm font-label text-label-sm">Draf</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-span-4 bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Hak Akses Peran</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Anda masuk sebagai <strong>Admin</strong> dengan akses penuh ke modul paket wisata, berita, pengumuman, halaman statis, dan manajemen pengguna.</p>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover inline-flex items-center gap-gutter-xs">
+            <span>Lihat Portal Publik</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

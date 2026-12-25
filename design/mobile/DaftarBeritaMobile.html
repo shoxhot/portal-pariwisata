@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Berita Mobile — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[360px] mx-auto flex flex-col border-x border-outline-variant bg-surface">
+
+    <!-- Navbar Mobile (Hamburger Menu) -->
+    <header class="bg-primary text-on-primary border-b border-primary-hover relative">
+      <div class="px-gutter-md h-16 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-primary">Polpar Banua</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Buka menu navigasi" class="inline-flex items-center justify-center w-10 h-10 bg-primary-hover text-on-primary rounded-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav-drawer" aria-label="Navigasi utama mobile" hidden class="bg-primary-hover border-t border-primary px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary py-gutter-xs border-b border-primary">Beranda</a>
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary py-gutter-xs border-b border-primary">Paket Wisata</a>
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary py-gutter-xs border-b border-primary">Berita</a>
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary py-gutter-xs border-b border-primary">Program Studi</a>
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary py-gutter-xs border-b border-primary">Fasilitas</a>
+        <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg bg-surface-container-lowest text-primary px-gutter-md py-gutter-sm rounded-sm text-center mt-gutter-xs">Portal Admin</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Warta &amp; Jurnal Kampus</span>
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface">Berita Terkini</h1>
+      </header>
+
+      <label class="relative flex items-center">
+        <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" placeholder="Cari berita kampus..." class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary rounded-sm pl-10 pr-gutter-md py-2.5 font-body text-body-md text-on-surface">
+      </label>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden">
+          <img src="../images/news_campus_culinary.jpg" alt="Juara Kuliner Nusantara" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">20 Desember 2026</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Mahasiswa Polpar Banua Raih Juara Kuliner Nusantara 2026</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tim D3 Seni Kuliner mengangkat gastronomi Soto Banjar berbahan pangan lokal.</p>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden">
+          <img src="../images/paket_loksado.jpg" alt="Kuliah Lapangan Loksado" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">14 Desember 2026</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Kuliah Lapangan Ekowisata Loksado Bersama Masyarakat Adat</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Mahasiswa merancang jalur interpretasi alam di lereng Meratus.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer Mobile -->
+    <footer class="bg-on-surface text-surface px-gutter-md py-gutter-xl flex flex-col gap-gutter-sm">
+      <span data-design-text-token="title-lg" class="font-headline text-title-lg text-surface">Politeknik Pariwisata Banua</span>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-secondary">Jl. Ahmad Yani Km. 18, Banjarbaru, Kalimantan Selatan</p>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-surface">humas@polparbanua.ac.id • (0511) 470-5512</span>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (!btn || !drawer) return;
+      btn.addEventListener('click', function () {
+        var isHidden = drawer.hasAttribute('hidden');
+        if (isHidden) {
+          drawer.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+        } else {
+          drawer.setAttribute('hidden', '');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

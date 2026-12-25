@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Paket Wisata — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Sidebar Admin (Identik) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-on-surface text-surface border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="px-gutter-lg h-20 flex items-center gap-gutter-sm border-b border-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">explore</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-surface">Polpar Banua</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Panel Admin</span>
+          </div>
+        </div>
+
+        <nav aria-label="Navigasi Admin" class="p-gutter-md flex flex-col gap-gutter-xs">
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm bg-primary text-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">luggage</span>
+            <span>Paket Wisata</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">article</span>
+            <span>Berita &amp; Pengumuman</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span>Prodi &amp; Fasilitas</span>
+          </a>
+          <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-3 rounded-sm text-surface hover:bg-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span>Pengguna</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-on-surface-variant flex flex-col gap-gutter-sm">
+        <div class="px-gutter-sm">
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-surface">Siti Rahmawati</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Administrator</p>
+        </div>
+        <a href="#" data-design-text-token="label-lg" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-sm text-secondary hover:text-surface font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama: Tabel & Form Kelola Paket Wisata -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-lg">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Manajemen Etalase</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Kelola Paket Wisata</h1>
+        </div>
+      </header>
+
+      <!-- Tabel Daftar Paket Wisata -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Daftar Paket</h2>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">Total: 4 paket</span>
+        </div>
+
+        <!-- COMPONENT: table-interactive -->
+        <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container-low border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Judul Paket</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Destinasi</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Durasi</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant text-right"><span data-design-text-token="label-sm">Harga</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Status</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm uppercase text-on-surface-variant text-right"><span data-design-text-token="label-sm">Aksi</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Eksplorasi Pasar Terapung Lok Baintan</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Banjar, Kalsel</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant tabular-nums"><span data-design-text-token="body-md">3 Hari</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface text-right tabular-nums"><span data-design-text-token="body-md">Rp 1.450.000</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-sm bg-secondary text-on-secondary font-label text-label-sm">Terbit</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Ubah</a></td>
+              </tr>
+              <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Ekspedisi Rakit Bambu &amp; Hutan Meratus</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Loksado, HSS</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant tabular-nums"><span data-design-text-token="body-md">4 Hari</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface text-right tabular-nums"><span data-design-text-token="body-md">Rp 2.150.000</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-sm bg-secondary text-on-secondary font-label text-label-sm">Terbit</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Ubah</a></td>
+              </tr>
+              <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Lokakarya Pewarnaan Kain Sasirangan</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Banjarmasin</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface-variant tabular-nums"><span data-design-text-token="body-md">1 Hari</span></td>
+                <td class="px-gutter-md py-gutter-md font-body text-body-md text-on-surface text-right tabular-nums"><span data-design-text-token="body-md">Rp 550.000</span></td>
+                <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-sm">Draf</span></td>
+                <td class="px-gutter-md py-gutter-md text-right"><a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover">Ubah</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Form Tambah / Ubah Paket Wisata & Unggah Galeri -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="border-b border-outline-variant pb-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Formulir Paket Wisata &amp; Galeri Foto</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Format gambar yang diizinkan: JPG, PNG, atau WEBP maksimal 2 MB per berkas.</p>
+        </div>
+
+        <form class="grid grid-cols-12 gap-gutter-lg" action="#" method="post">
+          <label class="col-span-6 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Judul Paket Wisata</span>
+            <input type="text" value="Ekspedisi Rakit Bambu & Hutan Meratus" class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+          </label>
+
+          <label class="col-span-6 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Destinasi</span>
+            <input type="text" value="Loksado, Hulu Sungai Selatan" class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+          </label>
+
+          <label class="col-span-4 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Durasi (Hari)</span>
+            <input type="number" value="4" class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums">
+          </label>
+
+          <label class="col-span-4 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Estimasi Harga (Rp)</span>
+            <input type="number" value="2150000" class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums">
+          </label>
+
+          <label class="col-span-4 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Status Publikasi</span>
+            <select class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+              <option selected>Terbit (Tampil di Publik)</option>
+              <option>Draf (Sembunyikan)</option>
+            </select>
+          </label>
+
+          <label class="col-span-12 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Deskripsi Lengkap</span>
+            <textarea rows="3" class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">Program wisata edukasi ini mengajak peserta menelusuri jantung Pegunungan Meratus di Loksado bersama mahasiswa Program Studi D4 Usaha Perjalanan Wisata.</textarea>
+          </label>
+
+          <!-- Unggah Galeri Foto -->
+          <div class="col-span-12 flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Galeri Foto Paket</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">3 foto terunggah</span>
+            </div>
+
+            <div class="grid grid-cols-12 gap-gutter-md">
+              <div class="col-span-3 border border-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <img src="../images/paket_loksado.jpg" alt="Foto galeri 1" class="w-full h-28 object-cover rounded-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sungai Amandit</span>
+                  <button type="button" class="text-error font-label text-label-sm">Hapus</button>
+                </div>
+              </div>
+              <div class="col-span-3 border border-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <img src="../images/hero_banua_river.jpg" alt="Foto galeri 2" class="w-full h-28 object-cover rounded-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Persinggahan Pagi</span>
+                  <button type="button" class="text-error font-label text-label-sm">Hapus</button>
+                </div>
+              </div>
+              <label class="col-span-6 border border-dashed border-primary bg-surface-container-low rounded-sm p-gutter-lg flex flex-col items-center justify-center gap-gutter-xs cursor-pointer hover:bg-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">cloud_upload</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Unggah Foto Galeri Baru</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">JPG, PNG, WEBP — Maksimal 2 MB</span>
+                <input type="file" multiple accept=".jpg,.jpeg,.png,.webp" class="sr-only">
+              </label>
+            </div>
+          </div>
+
+          <div class="col-span-12 flex items-center justify-end gap-gutter-md pt-gutter-md border-t border-outline-variant">
+            <button type="button" class="bg-surface-container-lowest text-primary border border-primary hover:bg-surface-container-low px-gutter-lg py-3 rounded-sm font-label text-label-lg">Batal</button>
+            <button type="submit" class="bg-primary text-on-primary hover:bg-primary-hover px-gutter-lg py-3 rounded-sm font-label text-label-lg">Simpan Paket Wisata</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

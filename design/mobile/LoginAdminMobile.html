@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin Mobile — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[360px] mx-auto flex flex-col justify-center px-gutter-md py-gutter-xl border-x border-outline-variant bg-surface">
+    <main class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-lg">
+      <header class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Politeknik Pariwisata Banua</span>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Masuk Panel Admin</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Gunakan akun Admin atau Editor terdaftar.</p>
+      </header>
+
+      <form class="flex flex-col gap-gutter-md" action="#" method="post">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email Institusi</span>
+          <input type="email" placeholder="admin@polparbanua.ac.id" inputmode="email" required class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kata Sandi</span>
+          <input type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" required class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary rounded-sm px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+        </label>
+
+        <button type="submit" class="w-full bg-primary text-on-primary hover:bg-primary-hover px-gutter-lg py-3 rounded-sm font-label text-label-lg mt-gutter-xs">Masuk ke Dashboard</button>
+      </form>
+
+      <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary inline-flex items-center gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Beranda</span>
+      </a>
+    </main>
+  </div>
+</body>
+</html>

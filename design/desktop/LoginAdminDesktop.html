@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Politeknik Pariwisata Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen grid grid-cols-12">
+    <!-- Kolom Kiri Editorial Foto -->
+    <div class="col-span-6 relative bg-on-surface hidden md:block">
+      <img src="../images/hero_banua_river.jpg" alt="Pasar Terapung Lok Baintan Kalimantan Selatan" class="w-full h-full object-cover opacity-80">
+      <div class="absolute inset-x-0 bottom-0 p-gutter-xl bg-on-surface text-surface border-t border-outline-variant">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Portal Pengelola Konten</span>
+        <p data-design-text-token="headline-md" class="font-headline text-headline-md text-surface mt-gutter-xs">Politeknik Pariwisata Banua</p>
+      </div>
+    </div>
+
+    <!-- Kolom Kanan Form Login -->
+    <main class="col-span-12 md:col-span-6 flex items-center justify-center p-gutter-xl">
+      <div class="w-full max-w-md bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Akses Terbatas</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Masuk Panel Admin</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Gunakan akun Admin atau Editor yang terdaftar untuk mengelola berita, pengumuman, dan paket wisata.</p>
+        </header>
+
+        <form class="flex flex-col gap-gutter-md" action="#" method="post">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email Institusi</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" placeholder="admin@polparbanua.ac.id" inputmode="email" required class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm pl-10 pr-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kata Sandi</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">lock</span>
+              <input type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" required class="w-full bg-surface-container-lowest border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary rounded-sm pl-10 pr-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between pt-gutter-xs">
+            <label class="inline-flex items-center gap-gutter-sm">
+              <input type="checkbox" class="rounded-sm border-outline-variant text-primary focus:ring-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Ingat sesi saya</span>
+            </label>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button
+            type="submit"
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            class="w-full inline-flex items-center justify-center bg-primary text-on-primary hover:bg-primary-hover px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change mt-gutter-sm"
+          >
+            <span data-design-text-token="label-lg">Masuk ke Dashboard</span>
+          </button>
+        </form>
+
+        <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:text-primary-hover inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Beranda</span>
+          </a>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
