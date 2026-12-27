@@ -365,12 +365,12 @@ class ContentManagementTest extends TestCase
     public function test_search_is_case_insensitive_and_published_scope_uses_boolean(): void
     {
         Post::factory()->berita()->published()->create(['title' => 'Ekspedisi Meratus']);
-        Post::factory()->berita()->published()->create(['title' => 'Kegiatan Kampus']);
+        Post::factory()->berita()->published()->create(['title' => 'Wisuda Mahasiswa']);
 
         $this->get(route('portal.berita.index', ['q' => 'meratus']))
             ->assertOk()
             ->assertSee('Ekspedisi Meratus')
-            ->assertDontSee('Kegiatan Kampus');
+            ->assertDontSee('Wisuda Kampus');
 
         $published = TourPackage::factory()->published()->create();
         $draft = TourPackage::factory()->unpublished()->create();
