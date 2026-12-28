@@ -1,0 +1,27 @@
+DAFTAR PUSTAKA - Portal Politeknik Pariwisata Banua
+(versi terpasang dari composer.lock dan package-lock.json)
+
+PHP (Composer)
+- php ^8.3
+- laravel/framework v13.49.0
+- laravel/tinker v3.2.0
+- league/flysystem-aws-s3-v3 3.35.3
+
+PHP - pengembangan
+- fakerphp/faker v1.24.1
+- laravel/pail v1.3.0
+- laravel/pint v1.33.0
+- mockery/mockery 1.6.15
+- nunomaduro/collision v8.10.0
+- phpunit/phpunit 12.5.50
+
+JavaScript (npm)
+- alpinejs 3.17.6
+
+JavaScript - pengembangan
+- @tailwindcss/vite 4.3.5
+- axios 1.23.0
+- concurrently 9.2.5
+- laravel-vite-plugin 2.1.0
+- tailwindcss 4.3.5
+- vite 7.3.8
